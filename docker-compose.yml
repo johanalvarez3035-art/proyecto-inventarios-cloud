@@ -2,6 +2,7 @@ services:
   trainer:
     build: .
     image: inventario-app:1.0
+        restart: on-failure
     command: sh -c "python app/data_cleaning.py && python app/train_model.py"
     volumes:
       - ./data:/app/data
