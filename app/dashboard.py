@@ -27,16 +27,19 @@ st.title("Sistema de análisis de inventarios")
 
 tab_dash, tab_pred, tab_datos = st.tabs(["Dashboard", "Predicción de demanda", "Datos"])
 
-# ---------------- Filtros (3) ----------------
+# ---------------- Filtros (4) ----------------
 st.sidebar.header("Filtros")
 cats = sorted(df["categoria"].unique())
 alms = sorted(df["almacen"].unique())
 ests = sorted(df["estado_stock"].unique())
+provs = sorted(df["proveedor"].unique())
+
 f_cat = st.sidebar.multiselect("Categoría", cats, default=cats)
 f_alm = st.sidebar.multiselect("Almacén", alms, default=alms)
 f_est = st.sidebar.multiselect("Estado del stock", ests, default=ests)
+f_prov = st.sidebar.multiselect("Proveedor", provs, default=provs)
 
-f = df[df["categoria"].isin(f_cat) & df["almacen"].isin(f_alm) & df["estado_stock"].isin(f_est)]
+f = df[df["categoria"].isin(f_cat) & df["almacen"].isin(f_alm) & df["estado_stock"].isin(f_est) & df["proveedor"].isin(f_prov)]
 
 with tab_dash:
     if f.empty:
