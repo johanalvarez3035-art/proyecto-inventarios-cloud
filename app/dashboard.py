@@ -1,3 +1,6 @@
+# Dashboard interactivo para el análisis y visualización
+# de inventarios, indicadores KPI y predicción de demanda.
+
 import io
 from pathlib import Path
 
