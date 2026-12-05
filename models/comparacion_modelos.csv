@@ -1,0 +1,4 @@
+modelo,MAE,RMSE,R2
+Linear Regression,6.46,7.99,0.9621
+Gradient Boosting,8.67,11.09,0.9269
+Random Forest,9.83,11.79,0.9174
