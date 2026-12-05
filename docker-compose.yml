@@ -1,0 +1,48 @@
+services:
+  trainer:
+    build: .
+    image: inventario-app:1.0
+        restart: on-failure
+    command: sh -c "python app/data_cleaning.py && python app/train_model.py"
+    volumes:
+      - ./data:/app/data
+      - modelos:/app/models
+    networks:
+      - inventario-net
+
+  dashboard:
+    image: inventario-app:1.0
+    expose:
+      - "8501"
+    volumes:
+      - ./data:/app/data
+      - modelos:/app/models
+    depends_on:
+      trainer:
+        condition: service_completed_successfully
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+    networks:
+      - inventario-net
+
+  nginx:
+    image: nginx:alpine
+    ports:
+      - "8080:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - dashboard
+    restart: unless-stopped
+    networks:
+      - inventario-net
+
+volumes:
+  modelos:
+
+networks:
+  inventario-net:
