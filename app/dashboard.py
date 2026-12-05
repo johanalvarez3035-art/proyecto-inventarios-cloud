@@ -44,7 +44,7 @@ with tab_dash:
     else:
         # ---------------- KPIs (6) ----------------
         c1, c2, c3, c4, c5, c6 = st.columns(6)
-        c1.metric("Valor del inventario", f"${f['valor_inventario'].sum():,.0f}")
+        c1.metric("Valor total del inventario", f"${f['valor_inventario'].sum():,.0f}")
         c2.metric("Productos", f"{len(f)}")
         c3.metric("Agotados", int((f["estado_stock"] == "Agotado").sum()))
         c4.metric("Stock bajo", int((f["estado_stock"] == "Bajo").sum()))
