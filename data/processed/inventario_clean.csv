@@ -1,0 +1,295 @@
+id_inventario,producto,categoria,proveedor,almacen,stock_actual,stock_minimo,precio_costo,precio_venta,dias_reabasto,fecha_ultimo_ingreso,demanda_mensual,valor_inventario,margen_pct,mes_ingreso,estado_stock
+INV-0085,Cuaderno,Papeleria,Distribuidora Veracruz,Xalapa Centro,103,41,38.86,55.79,10,2026-09-17,110,4002.58,43.6,9,Normal
+INV-0221,Aceite 1L,Abarrotes,Comercial Xalapa,Coatepec,255,25,53.54,62.79,3,2026-10-05,92,13652.7,17.3,10,Exceso
+INV-0299,Cafe Soluble,Bebidas,Comercial Xalapa,Coatepec,38,48,44.36,54.72,5,2026-05-30,145,1685.68,23.4,5,Bajo
+INV-0288,Detergente 1Kg,Limpieza,Suministros Coatepec,Coatepec,169,43,35.62,43.06,15,2026-11-01,110,6019.78,20.9,11,Normal
+INV-0100,Aceite 1L,Abarrotes,Distribuidora Veracruz,Coatepec,279,27,34.9,44.84,4,2026-11-04,91,9737.1,28.5,11,Exceso
+INV-0276,Cloro 1L,Limpieza,Distribuidora Veracruz,Coatepec,178,30,44.25,68.56,15,2026-10-14,48,7876.5,54.9,10,Exceso
+INV-0142,Agua 1L,Bebidas,Mayoreo Del Golfo,Xalapa Centro,292,22,15.43,18.52,11,2026-03-15,84,4505.56,20.0,3,Exceso
+INV-0119,Agua 1L,Bebidas,Comercial Xalapa,Xalapa Centro,43,33,16.94,24.46,6,2026-06-23,122,728.42,44.4,6,Normal
+INV-0168,Harina 1Kg,Abarrotes,Mayoreo Del Golfo,Xalapa Centro,190,33,57.33,66.74,12,2026-10-18,90,10892.7,16.4,10,Exceso
+INV-0031,Jabon Barra,Limpieza,Distribuidora Veracruz,Coatepec,39,28,56.21,88.03,12,2026-03-25,68,2192.19,56.6,3,Normal
+INV-0123,Folder Paquete,Papeleria,Distribuidora Veracruz,Xalapa Norte,63,52,8.45,9.85,2,2026-07-24,122,532.35,16.6,7,Normal
+INV-0067,Memoria Usb 32Gb,Electronica,Mayoreo Del Golfo,Xalapa Norte,90,15,241.32,365.2,6,2026-05-22,4,21718.8,51.3,5,Exceso
+INV-0284,Detergente 1Kg,Limpieza,Mayoreo Del Golfo,Xalapa Norte,244,44,38.72,52.68,7,2026-03-14,114,9447.68,36.1,3,Exceso
+INV-0171,Atun Lata,Abarrotes,Comercial Xalapa,Coatepec,241,52,33.18,41.76,6,2026-09-04,151,7996.38,25.9,9,Normal
+INV-0075,Papel Bond Resma,Papeleria,Sin Proveedor,Xalapa Norte,31,30,20.92,29.66,5,2026-06-19,81,648.52,41.8,6,Normal
+INV-0273,Aceite 1L,Abarrotes,Comercial Xalapa,Xalapa Norte,256,30,36.72,58.41,2,2026-11-16,97,9400.32,59.1,11,Exceso
+INV-0071,Lapiz Caja,Papeleria,Comercial Xalapa,Xalapa Centro,268,12,70.53,85.45,2,2026-04-14,17,18902.04,21.2,4,Exceso
+INV-0139,Refresco 600Ml,Bebidas,Distribuidora Veracruz,Xalapa Centro,159,58,36.08,47.89,8,2026-11-14,161,5736.72,32.7,11,Normal
+INV-0218,Arroz 1Kg,Abarrotes,Suministros Coatepec,Xalapa Centro,142,47,48.42,67.37,8,2026-11-05,113,6875.64,39.1,11,Normal
+INV-0300,Atun Lata,Abarrotes,Suministros Coatepec,Coatepec,35,22,33.18,59.44,12,2026-07-24,72,1161.3,79.1,7,Normal
+INV-0164,Jabon Barra,Limpieza,Mayoreo Del Golfo,Xalapa Norte,123,51,33.67,40.81,9,2026-09-09,123,4141.41,21.2,9,Normal
+INV-0255,Papel Bond Resma,Papeleria,Mayoreo Del Golfo,Coatepec,256,46,11.66,14.52,6,2026-08-25,111,2984.96,24.5,8,Exceso
+INV-0189,Leche 1L,Bebidas,Distribuidora Veracruz,Coatepec,292,20,30.04,45.35,15,2026-02-06,63,8771.68,51.0,2,Exceso
+INV-0177,Papel Bond Resma,Papeleria,Suministros Coatepec,Xalapa Centro,81,57,43.09,61.56,4,2026-05-18,127,3490.29,42.9,5,Normal
+INV-0149,Memoria Usb 32Gb,Electronica,Comercial Xalapa,Xalapa Centro,145,10,54.17,81.32,4,2026-06-08,26,7854.65,50.1,6,Exceso
+INV-0160,Cuaderno,Papeleria,Comercial Xalapa,Xalapa Centro,177,19,60.19,81.7,15,2026-11-13,37,10653.63,35.7,11,Exceso
+INV-0058,Sal 1Kg,Abarrotes,Mayoreo Del Golfo,Xalapa Centro,281,39,50.97,65.47,10,2026-06-26,119,14322.57,28.4,6,Exceso
+INV-0095,Pila Aa Pack,Electronica,Mayoreo Del Golfo,Xalapa Centro,126,16,43.2,67.35,11,2026-06-02,33,5443.2,55.9,6,Exceso
+INV-0038,Audifonos,Electronica,Comercial Xalapa,Xalapa Norte,203,25,228.69,336.4,2,2026-10-18,41,46424.07,47.1,10,Exceso
+INV-0098,Cuaderno,Papeleria,Suministros Coatepec,Xalapa Norte,267,54,32.22,45.62,14,2026-08-30,118,8602.74,41.6,8,Normal
+INV-0289,Limpiador Multiusos,Limpieza,Sin Proveedor,Xalapa Norte,192,25,27.96,34.2,15,2026-02-07,51,5368.32,22.3,2,Exceso
+INV-0016,Folder Paquete,Papeleria,Mayoreo Del Golfo,Coatepec,136,15,34.85,51.58,4,2026-05-14,49,4739.6,48.0,5,Exceso
+INV-0295,Cloro 1L,Limpieza,Comercial Xalapa,Xalapa Norte,281,18,18.38,27.37,8,2026-04-24,66,5164.78,48.9,4,Exceso
+INV-0066,Cafe Soluble,Bebidas,Distribuidora Veracruz,Xalapa Centro,58,30,24.65,36.31,14,2026-04-07,101,1429.7,47.3,4,Normal
+INV-0126,Detergente 1Kg,Limpieza,Comercial Xalapa,Xalapa Norte,97,16,59.68,69.74,10,2026-10-23,40,5788.96,16.9,10,Exceso
+INV-0239,Cafe Soluble,Bebidas,Sin Proveedor,Coatepec,45,60,15.81,21.16,2,2026-09-04,185,711.45,33.8,9,Bajo
+INV-0015,Lapiz Caja,Papeleria,Distribuidora Veracruz,Xalapa Centro,111,55,38.04,48.68,12,2026-07-31,131,4222.44,28.0,7,Normal
+INV-0103,Audifonos,Electronica,Suministros Coatepec,Coatepec,226,46,243.14,296.62,2,2026-05-12,94,54949.64,22.0,5,Normal
+INV-0237,Boligrafos Pack,Papeleria,Suministros Coatepec,Coatepec,101,39,51.06,76.15,8,2026-06-26,85,5157.06,49.1,6,Normal
+INV-0091,Suavizante 1L,Limpieza,Distribuidora Veracruz,Xalapa Centro,103,19,51.13,65.35,7,2026-09-24,52,5266.39,27.8,9,Exceso
+INV-0174,Boligrafos Pack,Papeleria,Distribuidora Veracruz,Xalapa Centro,117,27,19.0,29.11,8,2026-03-14,76,2223.0,53.2,3,Normal
+INV-0090,Cable Usb,Electronica,Comercial Xalapa,Coatepec,107,32,261.14,363.87,10,2026-06-25,43,27941.98,39.3,6,Normal
+INV-0182,Pasta 200G,Abarrotes,Suministros Coatepec,Coatepec,139,41,24.79,38.76,6,2026-03-19,117,3445.81,56.4,3,Normal
+INV-0099,Lapiz Caja,Papeleria,Distribuidora Veracruz,Xalapa Centro,9,48,45.6,65.85,9,2026-09-30,115,410.4,44.4,9,Bajo
+INV-0087,Arroz 1Kg,Abarrotes,Suministros Coatepec,Xalapa Norte,73,43,47.3,63.34,6,2026-04-07,123,3452.9,33.9,4,Normal
+INV-0003,Cuaderno,Papeleria,Sin Proveedor,Coatepec,224,33,51.96,80.88,4,2026-02-09,87,11639.04,55.7,2,Exceso
+INV-0151,Foco Led,Electronica,Suministros Coatepec,Coatepec,197,56,51.01,64.64,9,2026-06-01,112,10048.97,26.7,6,Normal
+INV-0293,Audifonos,Electronica,Comercial Xalapa,Xalapa Norte,273,51,119.96,151.1,10,2026-03-25,86,32749.08,26.0,3,Exceso
+INV-0109,Limpiador Multiusos,Limpieza,Mayoreo Del Golfo,Xalapa Norte,122,11,23.53,31.7,5,2026-01-24,44,2870.66,34.7,1,Exceso
+INV-0267,Cloro 1L,Limpieza,Distribuidora Veracruz,Xalapa Norte,72,46,57.67,88.78,6,2026-09-11,122,4152.24,53.9,9,Normal
+INV-0231,Jabon Barra,Limpieza,Suministros Coatepec,Coatepec,281,38,53.76,76.6,2,2026-01-21,110,15106.56,42.5,1,Exceso
+INV-0194,Cafe Soluble,Bebidas,Mayoreo Del Golfo,Xalapa Norte,28,42,21.07,24.97,12,2026-06-28,125,589.96,18.5,6,Bajo
+INV-0217,Sal 1Kg,Abarrotes,Comercial Xalapa,Xalapa Centro,298,31,29.13,45.04,3,2026-08-16,103,8680.74,54.6,8,Exceso
+INV-0148,Te Caja,Bebidas,Sin Proveedor,Xalapa Norte,176,56,31.4,42.2,4,2026-06-16,182,5526.4,34.4,6,Normal
+INV-0296,Limpiador Multiusos,Limpieza,Distribuidora Veracruz,Xalapa Centro,111,49,32.46,50.2,11,2026-07-05,120,3603.06,54.7,7,Normal
+INV-0061,Foco Led,Electronica,Suministros Coatepec,Xalapa Norte,102,47,282.12,359.33,13,2026-01-16,70,28776.24,27.4,1,Normal
+INV-0172,Pasta 200G,Abarrotes,Distribuidora Veracruz,Coatepec,280,56,36.34,51.1,6,2026-10-24,155,10175.2,40.6,10,Normal
+INV-0074,Aceite 1L,Abarrotes,Mayoreo Del Golfo,Coatepec,62,58,29.15,42.72,12,2026-06-19,136,1807.3,46.6,6,Normal
+INV-0238,Detergente 1Kg,Limpieza,Suministros Coatepec,Xalapa Norte,223,12,26.52,42.23,13,2026-10-05,37,5913.96,59.2,10,Exceso
+INV-0169,Agua 1L,Bebidas,Mayoreo Del Golfo,Xalapa Centro,114,52,22.77,18.24,3,2026-03-16,177,2595.78,-19.9,3,Normal
+INV-0264,Cable Usb,Electronica,Suministros Coatepec,Coatepec,149,46,205.77,289.41,3,2026-03-29,71,30659.73,40.6,3,Normal
+INV-0081,Cable Usb,Electronica,Distribuidora Veracruz,Coatepec,196,29,183.78,216.9,11,2026-11-18,52,36020.88,18.0,11,Exceso
+INV-0154,Refresco 600Ml,Bebidas,Mayoreo Del Golfo,Xalapa Norte,58,33,16.06,21.94,9,2026-10-17,120,931.48,36.6,10,Normal
+INV-0130,Folder Paquete,Papeleria,Suministros Coatepec,Xalapa Norte,173,58,73.68,101.84,15,2026-09-16,115,12746.64,38.2,9,Normal
+INV-0082,Limpiador Multiusos,Limpieza,Comercial Xalapa,Coatepec,258,23,66.68,82.74,5,2026-11-02,60,17203.44,24.1,11,Exceso
+INV-0019,Foco Led,Electronica,Suministros Coatepec,Coatepec,86,16,117.19,141.3,9,2026-01-29,29,10078.34,20.6,1,Exceso
+INV-0114,Detergente 1Kg,Limpieza,Mayoreo Del Golfo,Xalapa Centro,227,49,64.65,100.61,3,2026-05-19,125,14675.55,55.6,5,Normal
+INV-0195,Audifonos,Electronica,Comercial Xalapa,Xalapa Norte,92,48,244.73,284.73,12,2026-02-04,78,22515.16,16.3,2,Normal
+INV-0254,Agua 1L,Bebidas,Comercial Xalapa,Xalapa Centro,112,58,41.75,65.16,8,2026-05-30,157,4676.0,56.1,5,Normal
+INV-0056,Sal 1Kg,Abarrotes,Suministros Coatepec,Coatepec,143,53,38.52,50.33,8,2026-10-21,136,5508.36,30.7,10,Normal
+INV-0133,Pasta 200G,Abarrotes,Mayoreo Del Golfo,Xalapa Norte,278,52,46.42,55.71,15,2026-03-20,143,12904.76,20.0,3,Exceso
+INV-0287,Atun Lata,Abarrotes,Distribuidora Veracruz,Xalapa Centro,73,47,22.99,30.52,15,2026-08-06,125,1678.27,32.8,8,Normal
+INV-0213,Papel Bond Resma,Papeleria,Mayoreo Del Golfo,Xalapa Centro,54,17,12.56,20.06,9,2026-03-30,45,678.24,59.7,3,Normal
+INV-0156,Boligrafos Pack,Papeleria,Comercial Xalapa,Xalapa Norte,31,30,23.05,28.88,11,2026-01-11,61,714.55,25.3,1,Normal
+INV-0285,Jabon Barra,Limpieza,Distribuidora Veracruz,Xalapa Centro,152,16,65.7,81.37,4,2026-06-01,55,9986.4,23.9,6,Exceso
+INV-0185,Jabon Barra,Limpieza,Distribuidora Veracruz,Xalapa Centro,105,42,19.88,31.67,11,2026-04-25,94,2087.4,59.3,4,Normal
+INV-0023,Harina 1Kg,Abarrotes,Suministros Coatepec,Xalapa Norte,31,25,29.78,47.45,10,2026-05-26,82,923.18,59.3,5,Normal
+INV-0203,Limpiador Multiusos,Limpieza,Distribuidora Veracruz,Xalapa Centro,234,30,65.89,102.16,9,2026-01-06,56,15418.26,55.0,1,Exceso
+INV-0112,Lapiz Caja,Papeleria,Distribuidora Veracruz,Xalapa Norte,256,55,61.31,89.12,12,2026-02-01,122,15695.36,45.4,2,Normal
+INV-0140,Cloro 1L,Limpieza,Sin Proveedor,Xalapa Norte,156,20,50.76,67.89,14,2026-01-09,44,7918.56,33.7,1,Exceso
+INV-0241,Atun Lata,Abarrotes,Comercial Xalapa,Xalapa Centro,72,24,59.51,68.77,7,2026-01-29,75,4284.72,15.6,1,Normal
+INV-0127,Pasta 200G,Abarrotes,Mayoreo Del Golfo,Coatepec,140,28,25.73,32.44,14,2026-09-19,59,3602.2,26.1,9,Normal
+INV-0245,Papel Bond Resma,Papeleria,Suministros Coatepec,Xalapa Norte,136,24,19.61,23.38,10,2026-05-18,55,2666.96,19.2,5,Exceso
+INV-0175,Folder Paquete,Papeleria,Comercial Xalapa,Coatepec,232,38,30.8,35.49,4,2026-07-03,93,7145.6,15.2,7,Exceso
+INV-0105,Boligrafos Pack,Papeleria,Distribuidora Veracruz,Xalapa Centro,15,26,89.76,114.66,8,2026-04-30,52,1346.4,27.7,4,Bajo
+INV-0115,Detergente 1Kg,Limpieza,Mayoreo Del Golfo,Xalapa Centro,31,26,48.06,29.35,3,2026-07-26,72,1489.86,-38.9,7,Normal
+INV-0092,Cable Usb,Electronica,Mayoreo Del Golfo,Xalapa Centro,79,22,71.7,111.4,7,2026-03-05,40,5664.3,55.4,3,Normal
+INV-0214,Limpiador Multiusos,Limpieza,Distribuidora Veracruz,Xalapa Norte,179,57,32.59,46.05,2,2026-11-22,144,5833.61,41.3,11,Normal
+INV-0271,Te Caja,Bebidas,Suministros Coatepec,Xalapa Norte,238,19,21.85,32.44,2,2026-08-19,89,5200.3,48.5,8,Exceso
+INV-0116,Suavizante 1L,Limpieza,Mayoreo Del Golfo,Xalapa Centro,246,36,30.52,37.64,7,2026-10-21,102,7507.92,23.3,10,Exceso
+INV-0180,Detergente 1Kg,Limpieza,Distribuidora Veracruz,Xalapa Centro,170,50,39.41,60.49,11,2026-03-24,113,6699.7,53.5,3,Normal
+INV-0263,Jugo 1L,Bebidas,Comercial Xalapa,Coatepec,45,17,39.53,59.39,15,2026-09-19,64,1778.85,50.2,9,Normal
+INV-0025,Papel Bond Resma,Papeleria,Suministros Coatepec,Xalapa Norte,104,49,77.58,123.36,12,2026-02-23,117,8068.32,59.0,2,Normal
+INV-0102,Pasta 200G,Abarrotes,Suministros Coatepec,Xalapa Norte,30,37,56.33,72.95,2,2026-11-26,104,1689.9,29.5,11,Bajo
+INV-0266,Cloro 1L,Limpieza,Suministros Coatepec,Xalapa Centro,161,35,52.85,82.28,3,2026-02-21,95,8508.85,55.7,2,Normal
+INV-0229,Limpiador Multiusos,Limpieza,Suministros Coatepec,Xalapa Centro,185,36,58.15,89.74,2,2026-05-08,109,10757.75,54.3,5,Exceso
+INV-0063,Agua 1L,Bebidas,Comercial Xalapa,Xalapa Centro,142,53,14.1,17.41,7,2026-02-24,147,2002.2,23.5,2,Normal
+INV-0292,Te Caja,Bebidas,Distribuidora Veracruz,Xalapa Centro,182,26,25.69,40.58,4,2026-07-10,112,4675.58,58.0,7,Exceso
+INV-0079,Cloro 1L,Limpieza,Comercial Xalapa,Xalapa Norte,23,47,37.93,45.91,10,2026-10-06,106,872.39,21.0,10,Bajo
+INV-0146,Pila Aa Pack,Electronica,Suministros Coatepec,Xalapa Centro,119,16,224.58,307.74,13,2026-07-08,18,26725.02,37.0,7,Exceso
+INV-0051,Boligrafos Pack,Papeleria,Mayoreo Del Golfo,Coatepec,252,14,58.53,77.88,6,2026-02-05,46,14749.56,33.1,2,Exceso
+INV-0223,Cuaderno,Papeleria,Comercial Xalapa,Coatepec,31,43,20.6,26.42,6,2026-04-08,99,638.6,28.3,4,Bajo
+INV-0155,Jabon Barra,Limpieza,Comercial Xalapa,Coatepec,295,59,22.77,33.19,6,2026-09-09,148,6717.15,45.8,9,Normal
+INV-0053,Agua 1L,Bebidas,Comercial Xalapa,Xalapa Norte,28,33,29.77,43.23,13,2026-11-23,111,833.56,45.2,11,Bajo
+INV-0270,Jabon Barra,Limpieza,Distribuidora Veracruz,Xalapa Centro,290,31,46.06,57.21,4,2026-10-10,96,13357.4,24.2,10,Exceso
+INV-0208,Audifonos,Electronica,Comercial Xalapa,Xalapa Centro,77,17,257.72,316.44,4,2026-04-28,12,19844.44,22.8,4,Normal
+INV-0062,Papel Bond Resma,Papeleria,Suministros Coatepec,Xalapa Norte,64,25,17.82,27.6,5,2026-10-02,73,1140.48,54.9,10,Normal
+INV-0294,Te Caja,Bebidas,Suministros Coatepec,Xalapa Norte,127,20,30.95,36.97,5,2026-04-08,85,3930.65,19.5,4,Exceso
+INV-0242,Detergente 1Kg,Limpieza,Mayoreo Del Golfo,Xalapa Norte,149,55,46.91,70.75,7,2026-09-17,129,6989.59,50.8,9,Normal
+INV-0269,Folder Paquete,Papeleria,Distribuidora Veracruz,Xalapa Norte,23,26,38.06,45.48,4,2026-09-25,74,875.38,19.5,9,Bajo
+INV-0029,Detergente 1Kg,Limpieza,Mayoreo Del Golfo,Coatepec,227,41,50.91,71.27,2,2026-07-25,108,11556.57,40.0,7,Exceso
+INV-0070,Suavizante 1L,Limpieza,Distribuidora Veracruz,Coatepec,64,49,64.72,86.31,15,2026-03-21,116,4142.08,33.4,3,Normal
+INV-0037,Foco Led,Electronica,Distribuidora Veracruz,Coatepec,192,58,64.72,94.1,9,2026-10-15,114,12426.24,45.4,10,Normal
+INV-0041,Atun Lata,Abarrotes,Suministros Coatepec,Coatepec,109,31,21.18,31.4,11,2026-02-03,98,2308.62,48.3,2,Normal
+INV-0290,Limpiador Multiusos,Limpieza,Suministros Coatepec,Xalapa Norte,295,11,19.29,28.13,14,2026-04-09,30,5690.55,45.8,4,Exceso
+INV-0209,Agua 1L,Bebidas,Distribuidora Veracruz,Xalapa Centro,158,50,27.29,37.61,6,2026-11-22,137,4311.82,37.8,11,Normal
+INV-0012,Pila Aa Pack,Electronica,Distribuidora Veracruz,Xalapa Norte,14,43,148.39,214.33,11,2026-03-17,71,2077.46,44.4,3,Bajo
+INV-0187,Aceite 1L,Abarrotes,Suministros Coatepec,Coatepec,111,52,36.34,55.09,14,2026-05-29,124,4033.74,51.6,5,Normal
+INV-0017,Suavizante 1L,Limpieza,Mayoreo Del Golfo,Xalapa Centro,186,21,37.73,56.12,15,2026-03-27,35,7017.78,48.7,3,Exceso
+INV-0265,Foco Led,Electronica,Comercial Xalapa,Xalapa Norte,64,40,208.78,249.93,12,2026-05-22,50,13361.92,19.7,5,Normal
+INV-0262,Arroz 1Kg,Abarrotes,Comercial Xalapa,Xalapa Centro,233,38,25.97,38.41,12,2026-09-24,109,6051.01,47.9,9,Exceso
+INV-0128,Papel Bond Resma,Papeleria,Comercial Xalapa,Xalapa Norte,285,16,77.65,91.59,15,2026-04-11,19,22130.25,18.0,4,Exceso
+INV-0047,Limpiador Multiusos,Limpieza,Suministros Coatepec,Coatepec,232,30,67.19,77.4,4,2026-02-10,78,15588.08,15.2,2,Exceso
+INV-0283,Cuaderno,Papeleria,Distribuidora Veracruz,Xalapa Centro,117,26,16.61,26.09,14,2026-09-10,53,1943.37,57.1,9,Normal
+INV-0277,Limpiador Multiusos,Limpieza,Distribuidora Veracruz,Xalapa Norte,289,33,65.3,86.69,13,2026-10-23,82,18871.7,32.8,10,Exceso
+INV-0129,Detergente 1Kg,Limpieza,Comercial Xalapa,Xalapa Norte,25,19,20.98,28.42,6,2026-03-25,69,524.5,35.5,3,Normal
+INV-0008,Boligrafos Pack,Papeleria,Comercial Xalapa,Coatepec,213,34,60.44,72.61,3,2026-11-13,76,12873.72,20.1,11,Exceso
+INV-0279,Sal 1Kg,Abarrotes,Suministros Coatepec,Xalapa Norte,174,23,37.7,75.84,15,2026-10-23,62,6559.8,101.2,10,Exceso
+INV-0236,Cuaderno,Papeleria,Comercial Xalapa,Xalapa Centro,7,53,25.14,35.32,9,2026-02-14,110,175.98,40.5,2,Bajo
+INV-0268,Agua 1L,Bebidas,Comercial Xalapa,Coatepec,290,56,22.77,18.16,4,2026-03-24,153,6603.3,-20.2,3,Exceso
+INV-0224,Leche 1L,Bebidas,Suministros Coatepec,Xalapa Norte,278,40,31.03,44.95,11,2026-03-12,138,8626.34,44.9,3,Exceso
+INV-0009,Agua 1L,Bebidas,Comercial Xalapa,Xalapa Centro,139,14,19.33,28.6,5,2026-06-21,85,2686.87,48.0,6,Exceso
+INV-0028,Cable Usb,Electronica,Suministros Coatepec,Coatepec,115,60,178.51,212.1,10,2026-11-04,132,20528.65,18.8,11,Normal
+INV-0282,Limpiador Multiusos,Limpieza,Mayoreo Del Golfo,Coatepec,30,14,45.63,64.83,8,2026-04-14,41,1368.9,42.1,4,Normal
+INV-0059,Cuaderno,Papeleria,Comercial Xalapa,Coatepec,142,36,48.36,68.46,13,2026-11-26,86,6867.12,41.6,11,Normal
+INV-0215,Papel Bond Resma,Papeleria,Mayoreo Del Golfo,Xalapa Centro,31,43,35.4,42.73,5,2026-02-26,116,1097.4,20.7,2,Bajo
+INV-0173,Boligrafos Pack,Papeleria,Sin Proveedor,Xalapa Centro,219,44,17.78,25.17,6,2026-04-10,113,3893.82,41.6,4,Normal
+INV-0249,Boligrafos Pack,Papeleria,Comercial Xalapa,Xalapa Centro,281,48,69.94,85.13,4,2026-05-28,115,19653.14,21.7,5,Exceso
+INV-0161,Pila Aa Pack,Electronica,Comercial Xalapa,Xalapa Norte,173,52,188.83,277.62,2,2026-10-18,108,32667.59,47.0,10,Normal
+INV-0032,Jugo 1L,Bebidas,Suministros Coatepec,Coatepec,157,58,17.08,25.96,15,2026-10-12,161,2681.56,52.0,10,Normal
+INV-0002,Papel Bond Resma,Papeleria,Comercial Xalapa,Xalapa Centro,170,33,19.03,28.41,11,2026-04-02,73,3235.1,49.3,4,Exceso
+INV-0178,Arroz 1Kg,Abarrotes,Mayoreo Del Golfo,Coatepec,135,27,42.49,51.98,2,2026-09-19,99,5736.15,22.3,9,Normal
+INV-0014,Lapiz Caja,Papeleria,Mayoreo Del Golfo,Xalapa Centro,181,35,38.14,60.76,14,2026-10-11,77,6903.34,59.3,10,Exceso
+INV-0010,Arroz 1Kg,Abarrotes,Comercial Xalapa,Coatepec,7,58,21.29,28.7,5,2026-05-15,156,149.03,34.8,5,Bajo
+INV-0147,Aceite 1L,Abarrotes,Suministros Coatepec,Xalapa Norte,239,18,59.11,76.84,10,2026-07-22,63,14127.29,30.0,7,Exceso
+INV-0298,Suavizante 1L,Limpieza,Suministros Coatepec,Xalapa Centro,125,53,50.96,63.24,6,2026-07-28,130,6370.0,24.1,7,Normal
+INV-0096,Te Caja,Bebidas,Mayoreo Del Golfo,Coatepec,61,53,25.9,35.96,13,2026-11-18,151,1579.9,38.8,11,Normal
+INV-0035,Memoria Usb 32Gb,Electronica,Comercial Xalapa,Xalapa Norte,135,30,197.54,87.13,8,2026-06-25,79,26667.9,-55.9,6,Normal
+INV-0097,Refresco 600Ml,Bebidas,Mayoreo Del Golfo,Coatepec,158,39,38.89,57.71,6,2026-01-03,131,6144.62,48.4,1,Normal
+INV-0227,Foco Led,Electronica,Comercial Xalapa,Xalapa Norte,294,41,289.19,410.09,6,2026-03-04,42,85021.86,41.8,3,Exceso
+INV-0211,Te Caja,Bebidas,Comercial Xalapa,Xalapa Centro,292,35,12.52,14.42,5,2026-02-13,101,3655.84,15.2,2,Exceso
+INV-0256,Harina 1Kg,Abarrotes,Distribuidora Veracruz,Xalapa Centro,170,28,25.48,34.69,7,2026-04-26,83,4331.6,36.1,4,Exceso
+INV-0207,Boligrafos Pack,Papeleria,Comercial Xalapa,Xalapa Norte,160,32,33.78,49.38,6,2026-01-20,92,5404.8,46.2,1,Normal
+INV-0046,Audifonos,Electronica,Comercial Xalapa,Xalapa Norte,269,41,246.73,379.02,8,2026-02-12,52,66370.37,53.6,2,Exceso
+INV-0162,Cuaderno,Papeleria,Comercial Xalapa,Xalapa Norte,107,60,19.9,24.23,15,2026-01-18,132,2129.3,21.8,1,Normal
+INV-0228,Detergente 1Kg,Limpieza,Distribuidora Veracruz,Xalapa Norte,1,58,69.76,87.48,4,2026-02-10,135,69.76,25.4,2,Bajo
+INV-0033,Aceite 1L,Abarrotes,Suministros Coatepec,Xalapa Centro,48,40,46.27,53.98,9,2026-01-25,110,2220.96,16.7,1,Normal
+INV-0250,Atun Lata,Abarrotes,Distribuidora Veracruz,Xalapa Norte,99,43,34.52,54.63,9,2026-06-24,118,3417.48,58.3,6,Normal
+INV-0134,Detergente 1Kg,Limpieza,Distribuidora Veracruz,Xalapa Centro,51,58,61.57,81.46,3,2026-07-23,144,3140.07,32.3,7,Bajo
+INV-0145,Memoria Usb 32Gb,Electronica,Mayoreo Del Golfo,Xalapa Norte,242,29,110.4,152.21,11,2026-04-18,46,26716.8,37.9,4,Exceso
+INV-0157,Frijol 1Kg,Abarrotes,Distribuidora Veracruz,Xalapa Centro,240,36,59.1,76.76,13,2026-10-09,86,14184.0,29.9,10,Exceso
+INV-0064,Foco Led,Electronica,Mayoreo Del Golfo,Coatepec,176,28,62.8,74.62,14,2026-09-09,48,11052.8,18.8,9,Exceso
+INV-0083,Sal 1Kg,Abarrotes,Suministros Coatepec,Coatepec,54,19,50.11,58.02,10,2026-09-25,70,2705.94,15.8,9,Normal
+INV-0107,Boligrafos Pack,Papeleria,Mayoreo Del Golfo,Xalapa Centro,138,25,31.28,47.12,3,2026-08-09,79,4316.64,50.6,8,Exceso
+INV-0243,Frijol 1Kg,Abarrotes,Suministros Coatepec,Xalapa Centro,61,48,52.76,73.03,9,2026-01-13,127,3218.36,38.4,1,Normal
+INV-0297,Memoria Usb 32Gb,Electronica,Mayoreo Del Golfo,Coatepec,38,57,222.79,284.09,15,2026-04-06,91,8466.02,27.5,4,Bajo
+INV-0042,Lapiz Caja,Papeleria,Mayoreo Del Golfo,Coatepec,0,14,86.63,130.85,14,2026-07-27,11,0.0,51.0,7,Agotado
+INV-0222,Detergente 1Kg,Limpieza,Distribuidora Veracruz,Xalapa Centro,156,43,37.36,52.96,2,2026-02-26,124,5828.16,41.8,2,Normal
+INV-0165,Detergente 1Kg,Limpieza,Comercial Xalapa,Coatepec,132,51,48.06,75.14,3,2026-06-30,129,6343.92,56.3,6,Normal
+INV-0110,Cuaderno,Papeleria,Suministros Coatepec,Coatepec,36,57,89.93,122.69,3,2026-11-27,132,3237.48,36.4,11,Bajo
+INV-0190,Cafe Soluble,Bebidas,Distribuidora Veracruz,Xalapa Centro,104,57,29.8,42.33,7,2026-08-01,161,3099.2,42.0,8,Normal
+INV-0235,Jabon Barra,Limpieza,Distribuidora Veracruz,Coatepec,25,60,18.56,27.41,9,2026-01-11,144,464.0,47.7,1,Bajo
+INV-0122,Folder Paquete,Papeleria,Suministros Coatepec,Xalapa Centro,13,37,10.97,14.75,4,2026-05-09,92,142.61,34.5,5,Bajo
+INV-0052,Arroz 1Kg,Abarrotes,Comercial Xalapa,Xalapa Norte,267,22,22.71,35.27,6,2026-09-02,67,6063.57,55.3,9,Exceso
+INV-0057,Detergente 1Kg,Limpieza,Mayoreo Del Golfo,Xalapa Centro,252,29,57.72,88.54,8,2026-03-04,84,14545.44,53.4,3,Exceso
+INV-0259,Pasta 200G,Abarrotes,Comercial Xalapa,Xalapa Norte,202,30,41.39,54.66,10,2026-01-23,78,8360.78,32.1,1,Exceso
+INV-0159,Limpiador Multiusos,Limpieza,Distribuidora Veracruz,Xalapa Centro,9,43,58.77,68.87,2,2026-05-20,101,528.93,17.2,5,Bajo
+INV-0086,Cuaderno,Papeleria,Suministros Coatepec,Xalapa Centro,108,19,88.9,115.97,6,2026-09-04,51,9601.2,30.4,9,Exceso
+INV-0121,Limpiador Multiusos,Limpieza,Suministros Coatepec,Xalapa Norte,133,30,52.13,71.98,15,2026-07-21,59,6933.29,38.1,7,Normal
+INV-0200,Memoria Usb 32Gb,Electronica,Comercial Xalapa,Coatepec,117,24,173.31,254.53,14,2026-08-03,22,20277.27,46.9,8,Normal
+INV-0278,Boligrafos Pack,Papeleria,Distribuidora Veracruz,Xalapa Norte,264,32,56.14,72.62,3,2026-01-27,76,14820.96,29.4,1,Exceso
+INV-0226,Agua 1L,Bebidas,Comercial Xalapa,Xalapa Centro,174,34,22.77,26.37,13,2026-01-31,114,3961.98,15.8,1,Exceso
+INV-0088,Leche 1L,Bebidas,Distribuidora Veracruz,Xalapa Norte,16,31,43.29,68.47,5,2026-08-16,113,692.64,58.2,8,Bajo
+INV-0166,Foco Led,Electronica,Comercial Xalapa,Xalapa Norte,129,47,221.94,256.16,3,2026-03-28,105,28630.26,15.4,3,Normal
+INV-0030,Jabon Barra,Limpieza,Comercial Xalapa,Xalapa Centro,81,60,32.98,49.83,6,2026-10-13,142,2671.38,51.1,10,Normal
+INV-0246,Arroz 1Kg,Abarrotes,Mayoreo Del Golfo,Coatepec,1,60,35.17,54.53,5,2026-10-23,158,35.17,55.0,10,Bajo
+INV-0106,Boligrafos Pack,Papeleria,Suministros Coatepec,Xalapa Norte,34,22,33.78,112.34,13,2026-08-02,61,1148.52,232.6,8,Normal
+INV-0077,Leche 1L,Bebidas,Comercial Xalapa,Xalapa Norte,158,21,42.76,66.79,3,2026-10-15,81,6756.08,56.2,10,Exceso
+INV-0183,Cloro 1L,Limpieza,Suministros Coatepec,Xalapa Norte,87,12,48.59,65.82,6,2026-05-17,32,4227.33,35.5,5,Exceso
+INV-0050,Cuaderno,Papeleria,Distribuidora Veracruz,Xalapa Centro,51,18,15.79,18.37,13,2026-11-11,40,805.29,16.3,11,Normal
+INV-0233,Frijol 1Kg,Abarrotes,Sin Proveedor,Coatepec,274,14,32.45,43.1,5,2026-01-30,63,8891.3,32.8,1,Exceso
+INV-0006,Cable Usb,Electronica,Comercial Xalapa,Coatepec,249,12,160.33,240.8,5,2026-02-15,8,39922.17,50.2,2,Exceso
+INV-0018,Atun Lata,Abarrotes,Distribuidora Veracruz,Xalapa Norte,78,22,45.86,59.89,9,2026-01-12,73,3577.08,30.6,1,Normal
+INV-0094,Cafe Soluble,Bebidas,Comercial Xalapa,Xalapa Norte,183,46,34.01,44.09,5,2026-09-24,140,6223.83,29.6,9,Normal
+INV-0117,Sal 1Kg,Abarrotes,Comercial Xalapa,Xalapa Centro,208,24,21.44,30.08,8,2026-02-02,90,4459.52,40.3,2,Exceso
+INV-0257,Folder Paquete,Papeleria,Mayoreo Del Golfo,Xalapa Centro,17,47,31.95,47.29,7,2026-02-26,114,543.15,48.0,2,Bajo
+INV-0188,Cafe Soluble,Bebidas,Mayoreo Del Golfo,Coatepec,96,20,17.9,23.15,13,2026-08-26,83,1718.4,29.3,8,Normal
+INV-0163,Suavizante 1L,Limpieza,Mayoreo Del Golfo,Coatepec,200,17,67.19,78.7,2,2026-05-01,38,13438.0,17.1,5,Exceso
+INV-0135,Boligrafos Pack,Papeleria,Mayoreo Del Golfo,Coatepec,241,17,11.29,13.29,10,2026-04-09,48,2720.89,17.7,4,Exceso
+INV-0260,Limpiador Multiusos,Limpieza,Comercial Xalapa,Xalapa Norte,48,30,43.65,60.35,4,2026-02-26,84,2095.2,38.3,2,Normal
+INV-0191,Papel Bond Resma,Papeleria,Mayoreo Del Golfo,Xalapa Norte,21,37,65.56,81.78,7,2026-05-05,83,1376.76,24.7,5,Bajo
+INV-0065,Detergente 1Kg,Limpieza,Comercial Xalapa,Coatepec,139,52,52.21,68.07,15,2026-07-28,118,7257.19,30.4,7,Normal
+INV-0027,Cloro 1L,Limpieza,Suministros Coatepec,Xalapa Norte,47,15,59.83,90.17,6,2026-05-12,50,2812.01,50.7,5,Normal
+INV-0232,Cable Usb,Electronica,Comercial Xalapa,Xalapa Norte,204,19,223.41,312.57,14,2026-11-28,6,45575.64,39.9,11,Exceso
+INV-0170,Sal 1Kg,Abarrotes,Mayoreo Del Golfo,Coatepec,278,17,37.88,54.13,15,2026-09-07,58,10530.64,42.9,9,Exceso
+INV-0181,Audifonos,Electronica,Distribuidora Veracruz,Coatepec,115,43,146.28,184.96,12,2026-09-24,73,16822.2,26.4,9,Normal
+INV-0101,Foco Led,Electronica,Distribuidora Veracruz,Xalapa Centro,210,37,118.5,149.15,7,2026-02-22,89,24885.0,25.9,2,Exceso
+INV-0198,Aceite 1L,Abarrotes,Distribuidora Veracruz,Xalapa Norte,217,60,43.17,52.86,8,2026-05-31,176,9367.89,22.4,5,Normal
+INV-0210,Lapiz Caja,Papeleria,Mayoreo Del Golfo,Xalapa Norte,248,42,17.5,27.94,9,2026-07-13,91,4340.0,59.7,7,Exceso
+INV-0136,Refresco 600Ml,Bebidas,Comercial Xalapa,Xalapa Norte,294,18,17.06,24.98,13,2026-08-09,91,5015.64,46.4,8,Exceso
+INV-0274,Cable Usb,Electronica,Comercial Xalapa,Xalapa Norte,56,27,239.84,316.52,7,2026-08-18,31,13431.04,32.0,8,Normal
+INV-0124,Jabon Barra,Limpieza,Suministros Coatepec,Xalapa Centro,156,32,20.69,32.73,7,2026-11-25,89,3227.64,58.2,11,Normal
+INV-0186,Cloro 1L,Limpieza,Distribuidora Veracruz,Coatepec,166,50,39.76,52.19,13,2026-11-18,118,6600.16,31.3,11,Normal
+INV-0199,Te Caja,Bebidas,Suministros Coatepec,Xalapa Centro,291,24,22.62,33.39,5,2026-01-21,98,6582.42,47.6,1,Exceso
+INV-0118,Arroz 1Kg,Abarrotes,Mayoreo Del Golfo,Coatepec,158,35,49.95,59.73,15,2026-04-06,99,7892.1,19.6,4,Normal
+INV-0167,Refresco 600Ml,Bebidas,Suministros Coatepec,Coatepec,241,28,32.72,40.4,11,2026-06-25,84,7885.52,23.5,6,Exceso
+INV-0244,Cuaderno,Papeleria,Mayoreo Del Golfo,Xalapa Centro,140,48,89.21,118.97,12,2026-07-31,90,12489.4,33.4,7,Normal
+INV-0137,Boligrafos Pack,Papeleria,Comercial Xalapa,Xalapa Centro,98,29,18.24,22.68,5,2026-11-10,91,1787.52,24.3,11,Normal
+INV-0080,Lapiz Caja,Papeleria,Distribuidora Veracruz,Xalapa Centro,40,15,67.83,89.16,8,2026-09-21,32,2713.2,31.4,9,Normal
+INV-0205,Cloro 1L,Limpieza,Distribuidora Veracruz,Xalapa Centro,228,50,45.05,54.36,14,2026-10-08,115,10271.4,20.7,10,Normal
+INV-0141,Foco Led,Electronica,Suministros Coatepec,Coatepec,87,18,261.29,300.68,5,2026-06-02,21,22732.23,15.1,6,Normal
+INV-0158,Suavizante 1L,Limpieza,Comercial Xalapa,Xalapa Norte,260,37,41.85,65.65,11,2026-05-13,77,10881.0,56.9,5,Exceso
+INV-0132,Suavizante 1L,Limpieza,Suministros Coatepec,Xalapa Centro,242,34,58.15,68.21,2,2026-04-23,84,14072.3,17.3,4,Exceso
+INV-0040,Papel Bond Resma,Papeleria,Suministros Coatepec,Xalapa Centro,19,38,84.75,130.47,7,2026-04-13,83,1610.25,53.9,4,Bajo
+INV-0179,Pila Aa Pack,Electronica,Distribuidora Veracruz,Coatepec,291,12,205.0,307.05,7,2026-09-25,2,59655.0,49.8,9,Exceso
+INV-0206,Jugo 1L,Bebidas,Distribuidora Veracruz,Coatepec,227,16,38.0,46.16,3,2026-09-29,75,8626.0,21.5,9,Exceso
+INV-0216,Refresco 600Ml,Bebidas,Suministros Coatepec,Xalapa Centro,201,26,16.05,24.94,2,2026-10-30,116,3226.05,55.4,10,Exceso
+INV-0240,Cuaderno,Papeleria,Mayoreo Del Golfo,Coatepec,256,32,76.58,105.8,3,2026-07-14,68,19604.48,38.2,7,Exceso
+INV-0247,Boligrafos Pack,Papeleria,Comercial Xalapa,Coatepec,170,33,40.19,53.36,6,2026-04-14,89,6832.3,32.8,4,Exceso
+INV-0055,Limpiador Multiusos,Limpieza,Comercial Xalapa,Xalapa Norte,249,15,42.23,64.77,11,2026-01-19,43,10515.27,53.4,1,Exceso
+INV-0201,Refresco 600Ml,Bebidas,Suministros Coatepec,Xalapa Centro,259,54,35.78,53.04,5,2026-04-15,165,9267.02,48.2,4,Normal
+INV-0044,Cafe Soluble,Bebidas,Comercial Xalapa,Coatepec,63,53,30.78,38.65,10,2026-09-12,168,1939.14,25.6,9,Normal
+INV-0272,Azucar 1Kg,Abarrotes,Mayoreo Del Golfo,Xalapa Norte,257,43,53.0,61.5,13,2026-04-21,118,13621.0,16.0,4,Exceso
+INV-0049,Cuaderno,Papeleria,Distribuidora Veracruz,Xalapa Norte,234,36,43.61,82.04,13,2026-02-23,74,10204.74,88.1,2,Exceso
+INV-0036,Pasta 200G,Abarrotes,Mayoreo Del Golfo,Xalapa Norte,169,17,42.65,51.14,11,2026-01-17,63,7207.85,19.9,1,Exceso
+INV-0060,Folder Paquete,Papeleria,Mayoreo Del Golfo,Coatepec,17,47,57.17,75.96,6,2026-09-07,100,971.89,32.9,9,Bajo
+INV-0144,Jabon Barra,Limpieza,Suministros Coatepec,Xalapa Centro,114,11,28.04,32.26,3,2026-08-27,58,3196.56,15.0,8,Exceso
+INV-0054,Jabon Barra,Limpieza,Mayoreo Del Golfo,Coatepec,141,18,47.77,60.04,9,2026-05-28,47,6735.57,25.7,5,Exceso
+INV-0021,Cloro 1L,Limpieza,Mayoreo Del Golfo,Xalapa Norte,77,25,65.65,98.46,12,2026-09-21,49,5055.05,50.0,9,Normal
+INV-0125,Memoria Usb 32Gb,Electronica,Distribuidora Veracruz,Xalapa Centro,145,28,197.54,236.33,7,2026-06-10,42,28643.3,19.6,6,Exceso
+INV-0143,Refresco 600Ml,Bebidas,Distribuidora Veracruz,Xalapa Norte,287,54,35.71,54.93,8,2026-11-04,153,10248.77,53.8,11,Exceso
+INV-0111,Agua 1L,Bebidas,Suministros Coatepec,Coatepec,59,13,33.3,53.2,11,2026-03-16,60,1964.7,59.8,3,Normal
+INV-0281,Refresco 600Ml,Bebidas,Sin Proveedor,Xalapa Centro,35,52,27.46,36.63,4,2026-03-11,148,961.1,33.4,3,Bajo
+INV-0108,Cuaderno,Papeleria,Suministros Coatepec,Xalapa Centro,186,18,76.63,115.15,13,2026-06-08,41,14253.18,50.3,6,Exceso
+INV-0013,Cuaderno,Papeleria,Suministros Coatepec,Coatepec,280,44,27.07,42.94,14,2026-05-15,84,7579.6,58.6,5,Exceso
+INV-0048,Foco Led,Electronica,Comercial Xalapa,Xalapa Centro,194,37,105.88,146.28,15,2026-09-19,56,20540.72,38.2,9,Exceso
+INV-0204,Papel Bond Resma,Papeleria,Suministros Coatepec,Xalapa Norte,169,33,49.3,69.87,14,2026-10-25,56,8331.7,41.7,10,Exceso
+INV-0275,Detergente 1Kg,Limpieza,Comercial Xalapa,Xalapa Centro,280,45,48.06,91.81,11,2026-08-05,90,13456.8,91.0,8,Exceso
+INV-0120,Harina 1Kg,Abarrotes,Comercial Xalapa,Xalapa Centro,299,37,55.98,88.44,4,2026-09-21,109,16738.02,58.0,9,Exceso
+INV-0022,Refresco 600Ml,Bebidas,Mayoreo Del Golfo,Xalapa Norte,228,49,26.83,36.77,15,2026-08-03,144,6117.24,37.0,8,Normal
+INV-0084,Audifonos,Electronica,Distribuidora Veracruz,Xalapa Norte,96,53,164.64,222.92,11,2026-03-24,78,15805.44,35.4,3,Normal
+INV-0131,Detergente 1Kg,Limpieza,Mayoreo Del Golfo,Xalapa Centro,275,14,66.25,85.51,10,2026-03-11,40,18218.75,29.1,3,Exceso
+INV-0230,Sal 1Kg,Abarrotes,Distribuidora Veracruz,Coatepec,11,27,28.99,36.65,4,2026-01-24,93,318.89,26.4,1,Bajo
+INV-0034,Limpiador Multiusos,Limpieza,Mayoreo Del Golfo,Coatepec,94,13,62.76,82.7,7,2026-03-18,32,5899.44,31.8,3,Exceso
+INV-0005,Jabon Barra,Limpieza,Mayoreo Del Golfo,Coatepec,115,16,62.59,99.11,14,2026-04-03,49,7197.85,58.3,4,Exceso
+INV-0220,Memoria Usb 32Gb,Electronica,Distribuidora Veracruz,Coatepec,284,33,255.07,324.69,12,2026-04-22,42,72439.88,27.3,4,Exceso
+INV-0150,Aceite 1L,Abarrotes,Suministros Coatepec,Xalapa Norte,38,26,42.73,65.31,7,2026-01-19,93,1623.74,52.8,1,Normal
+INV-0225,Lapiz Caja,Papeleria,Mayoreo Del Golfo,Xalapa Centro,277,13,17.81,27.18,12,2026-02-14,25,4933.37,52.6,2,Exceso
+INV-0248,Jabon Barra,Limpieza,Distribuidora Veracruz,Xalapa Norte,236,37,22.16,32.29,12,2026-08-02,97,5229.76,45.7,8,Exceso
+INV-0286,Foco Led,Electronica,Sin Proveedor,Xalapa Centro,145,43,204.02,269.25,14,2026-08-19,64,29582.9,32.0,8,Normal
+INV-0234,Lapiz Caja,Papeleria,Comercial Xalapa,Coatepec,169,44,60.55,88.1,13,2026-01-25,104,10232.95,45.5,1,Normal
+INV-0011,Suavizante 1L,Limpieza,Comercial Xalapa,Xalapa Centro,159,22,42.85,59.94,5,2026-11-08,60,6813.15,39.9,11,Exceso
+INV-0280,Arroz 1Kg,Abarrotes,Distribuidora Veracruz,Xalapa Norte,112,16,30.33,42.81,11,2026-09-14,48,3396.96,41.1,9,Exceso
+INV-0072,Atun Lata,Abarrotes,Distribuidora Veracruz,Xalapa Centro,29,20,27.17,38.27,12,2026-06-18,65,787.93,40.9,6,Normal
+INV-0253,Pasta 200G,Abarrotes,Mayoreo Del Golfo,Xalapa Centro,297,28,23.14,35.56,12,2026-05-19,76,6872.58,53.7,5,Exceso
+INV-0093,Audifonos,Electronica,Mayoreo Del Golfo,Xalapa Norte,279,54,192.95,242.31,6,2026-04-23,97,53833.05,25.6,4,Exceso
+INV-0193,Folder Paquete,Papeleria,Suministros Coatepec,Coatepec,160,24,61.5,79.52,5,2026-11-07,65,9840.0,29.3,11,Exceso
+INV-0258,Sal 1Kg,Abarrotes,Mayoreo Del Golfo,Xalapa Centro,81,47,37.06,57.27,5,2026-06-06,141,3001.86,54.5,6,Normal
+INV-0196,Azucar 1Kg,Abarrotes,Distribuidora Veracruz,Xalapa Centro,49,10,39.71,51.86,13,2026-06-09,25,1945.79,30.6,6,Normal
+INV-0138,Sal 1Kg,Abarrotes,Suministros Coatepec,Xalapa Norte,150,38,37.7,48.48,5,2026-10-05,114,5655.0,28.6,10,Normal
+INV-0261,Boligrafos Pack,Papeleria,Distribuidora Veracruz,Xalapa Norte,130,55,14.9,22.11,11,2026-05-21,126,1937.0,48.4,5,Normal
+INV-0039,Agua 1L,Bebidas,Comercial Xalapa,Xalapa Norte,254,21,12.96,19.42,9,2026-07-01,85,3291.84,49.8,7,Exceso
+INV-0202,Pila Aa Pack,Electronica,Distribuidora Veracruz,Xalapa Centro,64,13,270.46,349.63,4,2026-03-09,10,17309.44,29.3,3,Normal
+INV-0291,Foco Led,Electronica,Mayoreo Del Golfo,Coatepec,219,55,281.14,366.26,8,2026-11-26,96,61569.66,30.3,11,Normal
+INV-0252,Cloro 1L,Limpieza,Sin Proveedor,Coatepec,264,25,25.83,32.02,12,2026-08-27,57,6819.12,24.0,8,Exceso
+INV-0113,Cloro 1L,Limpieza,Comercial Xalapa,Xalapa Centro,156,10,22.7,34.43,10,2026-07-20,45,3541.2,51.7,7,Exceso
+INV-0184,Folder Paquete,Papeleria,Comercial Xalapa,Xalapa Norte,198,48,34.0,48.33,13,2026-01-10,103,6732.0,42.1,1,Normal
+INV-0192,Papel Bond Resma,Papeleria,Comercial Xalapa,Xalapa Norte,113,32,61.13,81.69,6,2026-09-07,89,6907.69,33.6,9,Normal
+INV-0045,Sal 1Kg,Abarrotes,Comercial Xalapa,Xalapa Centro,180,47,50.22,71.81,7,2026-07-21,134,9039.6,43.0,7,Normal
+INV-0007,Aceite 1L,Abarrotes,Comercial Xalapa,Xalapa Centro,111,10,32.33,49.79,12,2026-01-08,47,3588.63,54.0,1,Exceso
+INV-0251,Pasta 200G,Abarrotes,Distribuidora Veracruz,Coatepec,265,18,36.12,44.44,9,2026-11-11,68,9571.8,23.0,11,Exceso
+INV-0076,Detergente 1Kg,Limpieza,Suministros Coatepec,Coatepec,127,16,25.68,34.07,12,2026-07-15,54,3261.36,32.7,7,Exceso
+INV-0001,Aceite 1L,Abarrotes,Distribuidora Veracruz,Xalapa Norte,1,12,50.05,68.31,14,2026-07-21,50,50.05,36.5,7,Bajo
+INV-0069,Arroz 1Kg,Abarrotes,Distribuidora Veracruz,Xalapa Norte,8,11,30.01,38.51,15,2026-11-27,55,240.08,28.3,11,Bajo
+INV-0219,Jabon Barra,Limpieza,Distribuidora Veracruz,Coatepec,197,46,18.76,26.82,13,2026-10-04,114,3695.72,43.0,10,Normal
+INV-0043,Folder Paquete,Papeleria,Suministros Coatepec,Xalapa Centro,2,51,73.67,86.34,15,2026-06-30,109,147.34,17.2,6,Bajo
+INV-0073,Jabon Barra,Limpieza,Comercial Xalapa,Xalapa Centro,124,40,36.94,59.06,15,2026-08-14,88,4580.56,59.9,8,Normal
+INV-0024,Foco Led,Electronica,Comercial Xalapa,Xalapa Norte,248,54,179.21,243.59,10,2026-09-20,98,44444.08,35.9,9,Normal
+INV-0104,Sal 1Kg,Abarrotes,Comercial Xalapa,Coatepec,32,22,19.98,30.84,6,2026-04-28,92,639.36,54.4,4,Normal
+INV-0212,Folder Paquete,Papeleria,Mayoreo Del Golfo,Coatepec,279,30,77.04,89.17,2,2026-02-17,77,21494.16,15.7,2,Exceso
+INV-0068,Agua 1L,Bebidas,Distribuidora Veracruz,Xalapa Norte,204,48,33.49,53.57,13,2026-02-09,138,6831.96,60.0,2,Normal
+INV-0026,Lapiz Caja,Papeleria,Distribuidora Veracruz,Xalapa Centro,168,55,61.51,82.13,5,2026-03-12,134,10333.68,33.5,3,Normal
+INV-0197,Refresco 600Ml,Bebidas,Sin Proveedor,Coatepec,150,38,25.1,29.08,4,2026-02-11,129,3765.0,15.9,2,Normal
+INV-0176,Suavizante 1L,Limpieza,Suministros Coatepec,Xalapa Norte,99,12,33.84,51.91,7,2026-06-27,48,3350.16,53.4,6,Exceso
