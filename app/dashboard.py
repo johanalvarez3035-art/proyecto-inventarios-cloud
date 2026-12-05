@@ -58,9 +58,11 @@ with tab_dash:
         g1, g2 = st.columns(2)
         val_cat = f.groupby("categoria", as_index=False)["valor_inventario"].sum()
         g1.plotly_chart(px.bar(val_cat, x="categoria", y="valor_inventario",
-                               title="Valor del inventario por categoría"), use_container_width=True)
-        g2.plotly_chart(px.pie(f, names="estado_stock", title="Distribución por estado del stock"),
-                        use_container_width=True)
+                       title="Valor del inventario por categoría",
+                       color="categoria"), use_container_width=True)
+        g2.plotly_chart(px.pie(f, names="estado_stock",
+                       title="Distribución del inventario por estado",
+                       color="estado_stock"), use_container_width=True)
 
         g3, g4 = st.columns(2)
         por_mes = f.groupby("mes_ingreso", as_index=False)["stock_actual"].sum().sort_values("mes_ingreso")
