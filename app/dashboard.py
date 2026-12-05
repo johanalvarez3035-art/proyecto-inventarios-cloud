@@ -34,10 +34,10 @@ alms = sorted(df["almacen"].unique())
 ests = sorted(df["estado_stock"].unique())
 provs = sorted(df["proveedor"].unique())
 
-f_cat = st.sidebar.multiselect("Categoría", cats, default=cats)
-f_alm = st.sidebar.multiselect("Almacén", alms, default=alms)
-f_est = st.sidebar.multiselect("Estado del stock", ests, default=ests)
-f_prov = st.sidebar.multiselect("Proveedor", provs, default=provs)
+f_cat = st.sidebar.multiselect("Categoría", cats, default=cats, help="Selecciona las categorías de productos que deseas consultar.")
+f_alm = st.sidebar.multiselect("Almacén", alms, default=alms, help="Selecciona los almacenes que deseas analizar.")
+f_est = st.sidebar.multiselect("Estado del stock", ests, default=ests, help="Filtra los productos según su nivel de existencias.")
+f_prov = st.sidebar.multiselect("Proveedor", provs, default=provs, help="Selecciona los proveedores que deseas consultar.")
 
 f = df[df["categoria"].isin(f_cat) & df["almacen"].isin(f_alm) & df["estado_stock"].isin(f_est) & df["proveedor"].isin(f_prov)]
 
